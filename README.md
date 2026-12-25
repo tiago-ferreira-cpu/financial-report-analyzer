@@ -2,8 +2,11 @@
 
 An automated Python tool designed for financial analysts and economists to extract key accounting metrics and identify hidden risks from corporate Annual Reports (PDFs) using the Grok API.
 
-## 🎯 Economic Purpose
-Reading 200+ page financial reports manually is time-consuming. This script automates the extraction of core fundamentals (Revenue, EBITDA, Net Debt) and leverages LLM reasoning to flag financial and operational risks from footnotes and management discussions.
+## 🎯 Economic Purpose & Features
+Reading 200+ page financial reports manually is time-consuming. This script automates fundamental analysis through three core modules:
+* **Structured Metric Extraction:** Uses Pydantic schemas and Grok API to parse Revenue, EBITDA, and Net Debt from PDF filings.
+* **Automated Financial Ratios:** Deterministically computes **EBITDA Margin (%)** and **Net Debt / EBITDA** leverage ratios in Python.
+* **YoY Sentiment & Tone Comparison:** Compares two consecutive annual reports (e.g., 2024 vs. 2025) to detect shifts in management sentiment, strategic priorities, and emerging risk factors.
 
 ## 🛠️ Tech Stack
 * **Python 3.10+**
